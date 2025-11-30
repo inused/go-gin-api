@@ -8,7 +8,7 @@ package tablesqls
 //`created_user` varchar(60) NOT NULL DEFAULT '' COMMENT '创建人',
 //PRIMARY KEY (`id`),
 //KEY `idx_admin_id` (`admin_id`)
-//) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='管理员菜单栏表';
+//) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='管理员菜单栏表';
 
 func CreateAdminMenuTableSql() (sql string) {
 	sql = "CREATE TABLE `admin_menu` ("
@@ -19,7 +19,7 @@ func CreateAdminMenuTableSql() (sql string) {
 	sql += "`created_user` varchar(60) NOT NULL DEFAULT '' COMMENT '创建人',"
 	sql += "PRIMARY KEY (`id`),"
 	sql += "KEY `idx_admin_id` (`admin_id`)"
-	sql += ") ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='管理员菜单栏表';"
+	sql += ") ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='管理员菜单栏表';"
 
 	return
 }

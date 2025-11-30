@@ -15,7 +15,7 @@ package tablesqls
 //`updated_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP COMMENT '更新时间',
 //`updated_user` varchar(60) NOT NULL DEFAULT '' COMMENT '更新人',
 //PRIMARY KEY (`id`)
-//) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='左侧菜单栏表';
+//) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='左侧菜单栏表';
 
 func CreateMenuTableSql() (sql string) {
 	sql = "CREATE TABLE `menu` ("
@@ -33,7 +33,7 @@ func CreateMenuTableSql() (sql string) {
 	sql += "`updated_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP COMMENT '更新时间',"
 	sql += "`updated_user` varchar(60) NOT NULL DEFAULT '' COMMENT '更新人',"
 	sql += "PRIMARY KEY (`id`)"
-	sql += ") ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='左侧菜单栏表';"
+	sql += ") ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='左侧菜单栏表';"
 
 	return
 }

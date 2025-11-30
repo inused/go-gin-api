@@ -22,7 +22,7 @@ package tablesqls
 //`updated_user` varchar(60) NOT NULL DEFAULT '' COMMENT '更新人',
 //PRIMARY KEY (`id`),
 //KEY `idx_name` (`name`)
-//) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='后台任务表';
+//) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='后台任务表';
 
 func CreateCronTaskTableSql() (sql string) {
 	sql = "CREATE TABLE `cron_task` ("
@@ -47,7 +47,7 @@ func CreateCronTaskTableSql() (sql string) {
 	sql += "`updated_user` varchar(60) NOT NULL DEFAULT '' COMMENT '更新人',"
 	sql += "PRIMARY KEY (`id`),"
 	sql += "KEY `idx_name` (`name`)"
-	sql += ") ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='后台任务表';"
+	sql += ") ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='后台任务表';"
 
 	return
 }

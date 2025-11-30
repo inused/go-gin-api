@@ -14,7 +14,7 @@ package tablesqls
 //`updated_user` varchar(60) NOT NULL DEFAULT '' COMMENT '更新人',
 //PRIMARY KEY (`id`),
 //UNIQUE KEY `unique_business_key` (`business_key`)
-//) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='已授权的调用方表';
+//) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='已授权的调用方表';
 
 func CreateAuthorizedTableSql() (sql string) {
 	sql = "CREATE TABLE `authorized` ("
@@ -31,7 +31,7 @@ func CreateAuthorizedTableSql() (sql string) {
 	sql += "`updated_user` varchar(60) NOT NULL DEFAULT '' COMMENT '更新人',"
 	sql += "PRIMARY KEY (`id`),"
 	sql += "UNIQUE KEY `unique_business_key` (`business_key`)"
-	sql += ") ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='已授权的调用方表';"
+	sql += ") ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='已授权的调用方表';"
 
 	return
 }

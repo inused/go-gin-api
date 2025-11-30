@@ -17,3 +17,7 @@
 
 # Project runtime log
 logs/*.log
+
+dist/
+
+*_bak.*

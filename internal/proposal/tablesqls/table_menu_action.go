@@ -12,7 +12,7 @@ package tablesqls
 //`updated_user` varchar(60) NOT NULL DEFAULT '' COMMENT '更新人',
 //PRIMARY KEY (`id`),
 //KEY `idx_menu_id` (`menu_id`)
-//) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='功能权限表';
+//) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='功能权限表';
 
 func CreateMenuActionTableSql() (sql string) {
 	sql = "CREATE TABLE `menu_action` ("
@@ -27,7 +27,7 @@ func CreateMenuActionTableSql() (sql string) {
 	sql += "`updated_user` varchar(60) NOT NULL DEFAULT '' COMMENT '更新人',"
 	sql += "PRIMARY KEY (`id`),"
 	sql += "KEY `idx_menu_id` (`menu_id`)"
-	sql += ") ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='功能权限表';"
+	sql += ") ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='功能权限表';"
 
 	return
 }
